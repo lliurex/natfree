@@ -4,6 +4,12 @@ natfree (2.18) noble; urgency=medium
 
  -- Raul Rodrigo Segura <raurodse@gmail.com>  Mon, 27 Jul 2026 12:35:25 +0200
 
+natfree (2.17.1) noble; urgency=medium
+
+  * Fixed dhclient configuration.
+
+ -- Hector Garcia Huerta <hectorgh@gmail.com>  Mon, 20 Apr 2026 12:46:08 +0200
+
 natfree (2.17) noble; urgency=medium
 
   * Add SRV_CART action to nfctl
