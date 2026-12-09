@@ -211,7 +211,7 @@ EOF
                         [ -z "$DEBUG" ] || echo "- Action: [ $ACTION ]"
 			delete_hosts_file "$HOSTS_BASE_FILE"
 			update-hosts
-			if [ -d /usr/bin/natfree-tie/hooks/destroy ]; then
+			if [ -d /usr/share/natfree-tie/hooks/destroy ]; then
 				run-parts /usr/share/natfree-tie/hooks/destroy
 			fi
 			;;
@@ -266,7 +266,7 @@ EOF
 
 		        # update /etc/hosts
 		        update-hosts
-			if [ -d /usr/bin/natfree-tie/hooks/put ]; then
+			if [ -d /usr/share/natfree-tie/hooks/put ]; then
 				run-parts /usr/share/natfree-tie/hooks/put
 			fi
 
