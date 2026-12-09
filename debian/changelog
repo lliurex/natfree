@@ -1,3 +1,9 @@
+natfree (2.19) noble; urgency=medium
+
+  * Add support for hooks 
+
+ -- Raul Rodrigo Segura <raurodse@gmail.com>  Mon, 27 Jul 2026 12:35:25 +0200
+
 natfree (2.18) noble; urgency=medium
 
   * Add restart directive. It should work fine on Macrolan now.
