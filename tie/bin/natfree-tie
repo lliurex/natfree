@@ -211,7 +211,9 @@ EOF
                         [ -z "$DEBUG" ] || echo "- Action: [ $ACTION ]"
 			delete_hosts_file "$HOSTS_BASE_FILE"
 			update-hosts
-			run-parts /usr/share/natfree-tie/hooks/destroy
+			if [ -d /usr/bin/natfree-tie/hooks/destroy ]; then
+				run-parts /usr/share/natfree-tie/hooks/destroy
+			fi
 			;;
 		C*|S*|U*)
 			ACTION="CONFIGURE SET UPDATE"
@@ -264,7 +266,9 @@ EOF
 
 		        # update /etc/hosts
 		        update-hosts
-			run-parts /usr/share/natfree-tie/hooks/put
+			if [ -d /usr/bin/natfree-tie/hooks/put ]; then
+				run-parts /usr/share/natfree-tie/hooks/put
+			fi
 
 			;;			
 		*)
